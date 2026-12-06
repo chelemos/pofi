@@ -7,7 +7,10 @@
 <!-- home-screen app: icon and full-screen launch (the files sit next to index.html on the website) -->
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Pofi">
 <meta name="theme-color" content="#ffe3ec">
 <meta name="mobile-web-app-capable" content="yes">
 <!-- a round, friendly typeface (with all the Turkish letters); the phone's own font is used until it loads -->
@@ -3435,6 +3438,7 @@ if (faceScanOn()) setTimeout(() => faceReady().catch(() => {}), 2500);
   } catch {}
   if (!settings.key) setStatus("Başlamak için sağ üstteki ⚙️ düğmesine 2 saniye basılı tut ve API anahtarını yapıştır.");
 })();
+
 </script>
 </body>
 </html>
